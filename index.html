@@ -514,12 +514,45 @@
           -webkit-print-color-adjust: exact;
           print-color-adjust: exact;
         }
+        @page {
+          size: A4;
+          margin: 12mm 12mm 14mm;
+        }
+        body {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        main {
+          padding-bottom: 0;
+        }
         section {
           break-inside: auto;
+          padding-top: 28px;
+        }
+        h2,
+        h3 {
+          break-after: avoid-page;
+          page-break-after: avoid;
         }
         .chart,
-        .tbl-scroll {
+        .tbl-scroll,
+        .note-box,
+        ol.steps li,
+        .points li {
           break-inside: avoid;
+        }
+        .tbl-scroll,
+        .chart-scroll {
+          overflow: visible;
+        }
+        .chart svg {
+          min-width: 0;
+        }
+        .swipe {
+          display: none !important;
+        }
+        footer {
+          padding: 12px 0 0;
         }
       }
     </style>
